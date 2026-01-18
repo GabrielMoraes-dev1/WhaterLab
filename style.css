@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #020617, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  color: #e5e7eb;
+}
+
+.app {
+  width: 100%;
+  max-width: 560px;
+  padding: 28px;
+  border-radius: 26px;
+  background: linear-gradient(160deg, #020617, #0f172a);
+  box-shadow: 0 40px 80px rgba(0,0,0,.8);
+}
+
+.top h1 {
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+.top p {
+  font-size: 12px;
+  opacity: .7;
+  margin-top: 4px;
+}
+
+.overview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 28px 0;
+}
+
+
+
+
+.span {
+    font-size: 54px;
+}
+.icon-box {
+  font-size: 70px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.card {
+  background: rgba(255,255,255,.05);
+  border-radius: 16px;
+  padding: 14px 10px;
+  text-align: center;
+  font-size: 12px;
+  transition: all .3s ease;
+}
+
+.card strong {
+  display: block;
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  background: rgba(255,255,255,.08);
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+  opacity: .6;
+  font-size: 11px;
+}
+
+@media (max-width: 520px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.temp-box h2 {
+  display: flex;
+  align-items: flex-start;
+}
+
+.temp-value {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.temp-unit {
+  font-size: 22px;
+  margin-top: -13px;
+  margin-left: 8px;
+  opacity: .8;
+}
+.temp-unit {
+  vertical-align: super;
+}
+.hourly {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 10px 0 18px;
+  margin-bottom: 20px;
+}
+
+.hour-card {
+  min-width: 70px;
+  background: rgba(255,255,255,.05);
+  border-radius: 14px;
+  padding: 10px 6px;
+  text-align: center;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.hour-card span {
+  display: block;
+}
+
+.hour {
+  opacity: .7;
+  margin-bottom: 4px;
+}
+
+.hour-icon {
+  font-size: 22px;
+  margin: 4px 0;
+}
+
+.hour-temp {
+  font-weight: 600;
+}
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-in {
+  animation: fadeSlideUp .6s ease forwards;
+}
+.rain {
+  display: block;
+  font-size: 10px;
+  opacity: .7;
+  margin-top: 4px;
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>WeatherLab • Dashboard Climático</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="app">
+
+  <header class="top">
+    <h1>WeatherLab</h1>
+    <p>Dashboard Meteorológico • Dados Ilustrativos</p>
+  </header>
+
+  <section class="overview">
+    <div class="temp-box">
+   <h2>
+  <span id="temp" class="temp-value"></span>
+  <span class="temp-unit">°C</span>
+</h2>
+
+      <span id="condition"></span>
+      <small>Sensação térmica: <strong id="feels"></strong>°C</small>
+    </div>
+    <div class="icon-box">
+      <span id="icon"></span>
+    </div>
+  </section>
+<section class="hourly">
+  <div class="hour-card">
+    <span class="hour">10h</span>
+    <span class="hour-icon">☀️</span>
+    <span class="hour-temp">29°</span>
+  </div>
+
+  <div class="hour-card">
+    <span class="hour">13h</span>
+    <span class="hour-icon">⛅</span>
+    <span class="hour-temp">31°</span>
+  </div>
+
+  <div class="hour-card">
+    <span class="hour">16h</span>
+    <span class="hour-icon">🌧️</span>
+    <span class="hour-temp">26°</span>
+  </div>
+
+  <div class="hour-card">
+    <span class="hour">19h</span>
+    <span class="hour-icon">🌙</span>
+    <span class="hour-temp">23°</span>
+  </div>
+
+    <div class="hour-card">
+    <span class="hour">21h</span>
+    <span class="hour-icon">🌙</span>
+    <span class="hour-temp">20°</span>
+  </div>
+
+    <div class="hour-card">
+    <span class="hour">23h</span>
+    <span class="hour-icon">🌙</span>
+    <span class="hour-temp">17°</span>
+  </div>
+</section>
+
+  <section class="grid">
+
+    <div class="card">💧 Umidade<br><strong id="humidity"></strong>%</div>
+    <div class="card">🌫️ Orvalho<br><strong id="dew"></strong>°C</div>
+    <div class="card">🌬️ Vento<br><strong id="wind"></strong> km/h</div>
+
+    <div class="card">🧭 Direção<br><strong id="direction"></strong></div>
+    <div class="card">🌪️ Rajadas<br><strong id="gust"></strong> km/h</div>
+    <div class="card">☁️ Pressão<br><strong id="pressure"></strong> hPa</div>
+
+    <div class="card">📈 Tendência<br><strong id="trend"></strong></div>
+    <div class="card">☀️ Índice UV<br><strong id="uv"></strong></div>
+    <div class="card">🌈 Radiação<br><strong id="radiation"></strong> W/m²</div>
+
+    <div class="card">🌧️ Chuva<br><strong id="rain"></strong>%</div>
+    <div class="card">👁️ Visibilidade<br><strong id="visibility"></strong> km</div>
+    <div class="card">🌍 Altitude<br><strong id="altitude"></strong> m</div>
+
+    <div class="card">📍 Latitude<br><strong id="lat"></strong></div>
+    <div class="card">📍 Longitude<br><strong id="lon"></strong></div>
+    <div class="card">🕒 Atualização<br><strong id="time"></strong></div>
+
+  </section>
+
+  <footer>
+    <small>* Projeto conceitual. Todos os dados são simulados.</small>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
